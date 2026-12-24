@@ -1,6 +1,9 @@
 # Wi-Fi Router Excuse
 
-A tiny program that prints one line (≤160 characters): the funniest excuse a
-Wi-Fi router can give for dropping your call.
+![make.fun](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221.svg)
+![rank](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/bomzvintson26-arch/wifi-router-excuse-makefun/rank.svg)
+![reward](https://make.fun/badge/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221/bomzvintson26-arch/wifi-router-excuse-makefun/reward.svg)
 
-Run: `node main.ts` (Node 22+, no dependencies)
+A one-line excuse a Wi-Fi router gives for dropping your call. Run `node main.ts`; it writes the line to /output/entry.txt.
+
+Entered in [make.fun](https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-wi-fi-bad98221).
